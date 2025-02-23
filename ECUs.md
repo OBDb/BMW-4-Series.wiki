@@ -4,7 +4,7 @@ These are the known ECUs on the 4 series, tested with a 2019 model year:
 01
 06
 08
-0D
+0D: Instrument cluster? 22D240 seems speed-related
 10
 12: Speed-related parameters (VSS)
 18
