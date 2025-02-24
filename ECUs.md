@@ -1,3 +1,5 @@
+ECU descriptions: https://bimmersport.co.nz/topic/39442-bmw-module-descriptions/
+
 These are the known ECUs on the 4 series, tested with a 2019 model year:
 
 ```
@@ -14,19 +16,19 @@ These are the known ECUs on the 4 series, tested with a 2019 model year:
 30: Power steering
 35: Touchbox? (https://f10.5post.com/forums/showthread.php?t=1850332)
 37: Amplifier?
-3F
-40
-43
-44
-56
-5E
+3F: Active sound design?
+40: Car access system?
+43: LHML?
+44: LHMR?
+56: Roof Function Center Module (https://www.bimmerfest.com/threads/“fzd-module”-where-is-this-part.1404677/)
+5E: Gear selector switch?
 60: Speed-related parameters (VSS) and Odometer
-61
-63
-67
-6D
-72
-78
-86
-F0
+61: ECALL?
+63: Head unit?
+67: iDrive controller?
+6D: Driver's seat
+72: Footwell / lighting
+78: Climate control
+86: ?
+F0: ?
 ```
