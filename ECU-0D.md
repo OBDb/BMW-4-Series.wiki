@@ -4,7 +4,8 @@ Timestamp: Feb 23, 2025 at 7:22:44 PM
 
 Purpose: possibly the instrument cluster.
 
-## 6F1.60D.221000
+
+## 221000
 
 ### 2019 model year
 
@@ -12,7 +13,7 @@ Purpose: possibly the instrument cluster.
 60DF106621000000000
 ```
 
-## 6F1.60D.222000
+## 222000
 
 ### 2019 model year
 
@@ -23,7 +24,7 @@ Purpose: possibly the instrument cluster.
 NO DATA
 ```
 
-## 6F1.60D.222001
+## 222001
 
 ### 2019 model year
 
@@ -37,7 +38,7 @@ NO DATA
 60DF1260300FFFFFFFF
 ```
 
-## 6F1.60D.222002
+## 222002
 
 ### 2019 model year
 
@@ -49,7 +50,7 @@ NO DATA
 60DF124010300FFFFFF
 ```
 
-## 6F1.60D.222504
+## 222504
 
 ### 2019 model year
 
@@ -59,7 +60,7 @@ NO DATA
 60DF122000A000AFFFF
 ```
 
-## 6F1.60D.223001
+## 223001
 
 ### 2019 model year
 
@@ -71,7 +72,7 @@ NO DATA
 60DF124050008000000
 ```
 
-## 6F1.60D.223002
+## 223002
 
 ### 2019 model year
 
@@ -80,7 +81,7 @@ NO DATA
 60DF12100000000FFFF
 ```
 
-## 6F1.60D.223004
+## 223004
 
 ### 2019 model year
 
@@ -89,7 +90,7 @@ NO DATA
 60DF1211C3E464F64FF
 ```
 
-## 6F1.60D.223005
+## 223005
 
 ### 2019 model year
 
@@ -98,7 +99,7 @@ NO DATA
 60DF12100000000FFFF
 ```
 
-## 6F1.60D.223006
+## 223006
 
 ### 2019 model year
 
@@ -107,7 +108,7 @@ NO DATA
 60DF12100000000FFFF
 ```
 
-## 6F1.60D.223007
+## 223007
 
 ### 2019 model year
 
@@ -116,7 +117,7 @@ NO DATA
 60DF12100000000FFFF
 ```
 
-## 6F1.60D.223008
+## 223008
 
 ### 2019 model year
 
@@ -125,7 +126,7 @@ NO DATA
 60DF12100000000FFFF
 ```
 
-## 6F1.60D.223009
+## 223009
 
 ### 2019 model year
 
@@ -134,7 +135,7 @@ NO DATA
 60DF12100000000FFFF
 ```
 
-## 6F1.60D.22300A
+## 22300A
 
 ### 2019 model year
 
@@ -143,7 +144,7 @@ NO DATA
 60DF12100000000FFFF
 ```
 
-## 6F1.60D.22300B
+## 22300B
 
 ### 2019 model year
 
@@ -152,7 +153,7 @@ NO DATA
 60DF121051401F4FFFF
 ```
 
-## 6F1.60D.22300C
+## 22300C
 
 ### 2019 model year
 
@@ -161,7 +162,7 @@ NO DATA
 60DF12100000000FFFF
 ```
 
-## 6F1.60D.22300D
+## 22300D
 
 ### 2019 model year
 
@@ -170,7 +171,7 @@ NO DATA
 60DF12178006EFFFFFF
 ```
 
-## 6F1.60D.22300E
+## 22300E
 
 ### 2019 model year
 
@@ -188,7 +189,7 @@ NO DATA
 60DF12A000100FFFFFF
 ```
 
-## 6F1.60D.22300F
+## 22300F
 
 ### 2019 model year
 
@@ -214,7 +215,7 @@ NO DATA
 60DF122008700FAFFFF
 ```
 
-## 6F1.60D.223011
+## 223011
 
 ### 2019 model year
 
@@ -239,7 +240,7 @@ NO DATA
 60DF1210002FFFFFFFF
 ```
 
-## 6F1.60D.223016
+## 223016
 
 ### 2019 model year
 
@@ -256,7 +257,7 @@ NO DATA
 NO DATA
 ```
 
-## 6F1.60D.223018
+## 223018
 
 ### 2019 model year
 
@@ -275,7 +276,7 @@ NO DATA
 NO DATA
 ```
 
-## 6F1.60D.22301E
+## 22301E
 
 ### 2019 model year
 
@@ -284,7 +285,7 @@ NO DATA
 60DF121050014012CFF
 ```
 
-## 6F1.60D.22301F
+## 22301F
 
 ### 2019 model year
 
@@ -298,7 +299,7 @@ NO DATA
 NO DATA
 ```
 
-## 6F1.60D.223020
+## 223020
 
 ### 2019 model year
 
@@ -307,7 +308,7 @@ NO DATA
 60DF1211B010EFFFFFF
 ```
 
-## 6F1.60D.223021
+## 223021
 
 ### 2019 model year
 
@@ -351,7 +352,7 @@ NO DATA
 NO DATA
 ```
 
-## 6F1.60D.2237FB
+## 2237FB
 
 ### 2019 model year
 
@@ -360,7 +361,7 @@ NO DATA
 60DF1210054AEFFFFFF
 ```
 
-## 6F1.60D.2237FC
+## 2237FC
 
 ### 2019 model year
 
@@ -371,7 +372,7 @@ NO DATA
 NO DATA
 ```
 
-## 6F1.60D.223801
+## 223801
 
 ### 2019 model year
 
@@ -381,7 +382,7 @@ NO DATA
 NO DATA
 ```
 
-## 6F1.60D.224000
+## 224000
 
 ### 2019 model year
 
@@ -391,7 +392,7 @@ NO DATA
 60DF12200FFFFFFFFFF
 ```
 
-## 6F1.60D.224200
+## 224200
 
 ### 2019 model year
 
@@ -3367,7 +3368,7 @@ NO DATA
 60DF129000000FFFFFF
 ```
 
-## 6F1.60D.22D223
+## 22D223
 
 ### 2019 model year
 
@@ -3377,7 +3378,7 @@ NO DATA
 60DF110CF6230212710
 ```
 
-## 6F1.60D.22D23B
+## 22D23B
 
 ### 2019 model year
 
@@ -3387,7 +3388,7 @@ NO DATA
 NO DATA
 ```
 
-## 6F1.60D.22D240
+## 22D240
 
 ### 2019 model year
 
@@ -3539,7 +3540,7 @@ NO DATA
 NO DATA
 ```
 
-## 6F1.60D.22D241
+## 22D241
 
 ### 2019 model year
 
@@ -3571,7 +3572,7 @@ NO DATA
 60DF110CF6230212710
 ```
 
-## 6F1.60D.22D242
+## 22D242
 
 ### 2019 model year
 
@@ -3581,7 +3582,7 @@ NO DATA
 NO DATA
 ```
 
-## 6F1.60D.22D243
+## 22D243
 
 ### 2019 model year
 
@@ -3593,7 +3594,7 @@ NO DATA
 NO DATA
 ```
 
-## 6F1.60D.22D244
+## 22D244
 
 ### 2019 model year
 
@@ -3601,7 +3602,7 @@ NO DATA
 60DF10562D2440000
 ```
 
-## 6F1.60D.22D245
+## 22D245
 
 ### 2019 model year
 
@@ -3611,7 +3612,7 @@ NO DATA
 60DF10562D2450001
 ```
 
-## 6F1.60D.22D246
+## 22D246
 
 ### 2019 model year
 
@@ -3619,7 +3620,7 @@ NO DATA
 60DF10562D2460000
 ```
 
-## 6F1.60D.22D24C
+## 22D24C
 
 ### 2019 model year
 
@@ -3627,7 +3628,7 @@ NO DATA
 60DF10562D24C0001
 ```
 
-## 6F1.60D.22D300
+## 22D300
 
 ### 2019 model year
 
@@ -3635,7 +3636,7 @@ NO DATA
 60DF10562D3000001
 ```
 
-## 6F1.60D.22D303
+## 22D303
 
 ### 2019 model year
 
@@ -3643,7 +3644,7 @@ NO DATA
 60DF10562D3030000
 ```
 
-## 6F1.60D.22D31C
+## 22D31C
 
 ### 2019 model year
 
@@ -3652,7 +3653,7 @@ NO DATA
 60DF1212814110B0EFF
 ```
 
-## 6F1.60D.22D377
+## 22D377
 
 ### 2019 model year
 
@@ -3661,7 +3662,7 @@ NO DATA
 60DF121000000000000
 ```
 
-## 6F1.60D.22D84A
+## 22D84A
 
 ### 2019 model year
 
@@ -3671,7 +3672,7 @@ NO DATA
 NO DATA
 ```
 
-## 6F1.60D.22F100
+## 22F100
 
 ### 2019 model year
 
@@ -3682,7 +3683,7 @@ NO DATA
 60DF1210001FFFFFFFF
 ```
 
-## 6F1.60D.22F101
+## 22F101
 
 ### 2019 model year
 
@@ -3698,7 +3699,7 @@ NO DATA
 60DF1285710040000FF
 ```
 
-## 6F1.60D.22F102
+## 22F102
 
 ### 2019 model year
 
